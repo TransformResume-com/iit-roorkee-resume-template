@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/iit-roorkee-resume-template?ref=github)
 
-![IIT Roorkee Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25750-f6e6-7776-93b9-066f424c5273/1796765826706.webp)
+![IIT Roorkee Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25750-f6e6-7776-93b9-066f424c5273/1796765826706.webp)
 
 [Download the sample PDF](iit-roorkee-resume-template.pdf)
 
